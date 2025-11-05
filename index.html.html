@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>প্রগতি ফাউন্ডেশন | Pragati Foundation</title>
+  <style>
+    /* ====== GENERAL ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Noto Sans Bengali", "Poppins", sans-serif;
+      background-color: #f8f5ff;
+      color: #333;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      background: linear-gradient(90deg, #4b0082, #7b2cbf);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    }
+    header h1 {
+      font-size: 48px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 20px;
+    }
+
+    /* ====== NAVBAR ====== */
+    nav {
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      text-decoration: none;
+      color: #4b0082;
+      font-weight: bold;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffb703;
+    }
+
+    /* ====== HERO SECTION ====== */
+    .hero {
+      background: url('https://i.ibb.co/2dtTntr/books.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0,0,0,0.5);
+    }
+    .hero h2, .hero p {
+      position: relative;
+      z-index: 2;
+    }
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 20px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* ====== ABOUT SECTION ====== */
+    .section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .section h2 {
+      text-align: center;
+      color: #4b0082;
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+    .about-content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+    }
+    .about-content img {
+      width: 350px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+    .about-content p {
+      flex: 1;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* ====== ADMISSION SECTION ====== */
+    .admission {
+      background-color: #4b0082;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .admission h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    .admission p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+    .admission button {
+      background-color: #ffb703;
+      color: #000;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .admission button:hover {
+      background-color: #ffd166;
+    }
+
+    /* ====== CONTACT SECTION ====== */
+    .contact {
+      background-color: #f0e6ff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .contact h2 {
+      color: #4b0082;
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    .contact-info {
+      font-size: 18px;
+      line-height: 1.8;
+    }
+    .contact-info strong {
+      color: #000;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background-color: #4b0082;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 16px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 32px; }
+      .hero h2 { font-size: 32px; }
+      .about-content { flex-direction: column; text-align: center; }
+      .about-content img { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>প্রগতি ফাউন্ডেশন</h1>
+    <p>Quality Education from Nursery to Class IV by Trained Teachers</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#admission">Admission</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>ADMISSION OPEN!</h2>
+    <p>Join a caring and well-trained environment where learning begins with joy and creativity.</p>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Pragati Foundation</h2>
+    <div class="about-content">
+      <img src="https://i.ibb.co/6J3yGKP/kids.jpg" alt="Students">
+      <p>
+        এখানে প্রশিক্ষণপ্রাপ্ত শিক্ষক দ্বারা নার্সারি ইত্যে শ্রেণী পর্যন্ত যত্নসহ পাঠনা-পাঠন করানো হয়।  
+        <br><br>
+        We focus on holistic development of children — combining fun, learning, and discipline.  
+        Classes are handled by certified and experienced teachers who make education enjoyable and meaningful.
+      </p>
+    </div>
+  </section>
+
+  <section id="admission" class="admission">
+    <h2>Admissions 2025 Now Open!</h2>
+    <p>Near : S.A.K. Primary Teacher Institute (D.EL.ED. College) Campus</p>
+    <button>Apply Now</button>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      📞 <strong>773879673 / 7797768606 / 9732771636 / 9609496395</strong><br>
+      📍 <strong>বহরা, টৌকান, ঘাটাল, পশ্চিম মেদিনীপুর</strong><br>
+      ✉️ pragatifoundation@gmail.com
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Pragati Foundation | Designed with ❤️ by ChatGPT
+  </footer>
+
+</body>
+</html>
